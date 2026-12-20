@@ -1,0 +1,6 @@
+ListLab uses unmodified runtime distributions.
+Pyodide 0.27.7 (MPL-2.0) https://github.com/pyodide/pyodide/tree/0.27.7
+Runtime files from https://cdn.jsdelivr.net/pyodide/v0.27.7/full/ . See LICENSE-pyodide.
+Python https://www.python.org/psf/license/ . See LICENSE-python.
+CodeMirror 5.65.16 https://github.com/codemirror/codemirror5 (MIT) See LICENSE.
+Manrope variable 5.2.5 by Fontsource https://fontsource.org/fonts/manrope (OFL) See LICENSE-font.
